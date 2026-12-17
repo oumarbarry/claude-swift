@@ -1,0 +1,7 @@
+claude-swift
+
+The types, the endpoints and their documentation under Sources/*/Generated are translated
+from anthropic-sdk-rust 0.2.0 (https://github.com/anthropics/anthropic-sdk-rust),
+Copyright 2026 Anthropic PBC, licensed under the Apache License, Version 2.0.
+
+This project is not made, endorsed or supported by Anthropic.
