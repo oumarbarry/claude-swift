@@ -4,7 +4,7 @@ The Claude API for Swift apps, on macOS 13, iOS 16 and later. No dependencies.
 
 > **Unofficial and experimental.** Anthropic does not make or support this package. Its types and
 > endpoints are translated from Anthropic's [Rust SDK](https://github.com/anthropics/anthropic-sdk-rust)
-> by a script. The tests use a local server: it has not been tried against the live API yet.
+> by a script.
 
 ```swift
 import Claude
